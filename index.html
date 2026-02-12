@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For My Crush 🌸</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Pacifico&family=Poppins:wght@300;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background Music (Hidden) -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="music.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Sakura Container -->
+    <div id="sakuraContainer"></div>
+
+    <!-- Envelope Section -->
+    <div class="container" id="envelopeSection">
+        <div class="envelope-wrapper" id="envelope">
+            <div class="envelope">
+                <div class="flap"></div>
+                <div class="pocket"></div>
+                <div class="letter-preview">
+                    <p>Open Me 💌</p>
+                </div>
+            </div>
+            <div class="shadow"></div>
+        </div>
+        <p class="hint">Tap to open ❤️</p>
+    </div>
+
+    <!-- Letter Section (Hidden initially) -->
+    <div class="container hidden" id="letterSection">
+        <div class="letter-content">
+            <div class="letter-text">
+                <h1>Dear Madamji 🌸</h1>
+                <p>
+                    I don't know what to say, or how to ask you.
+                    I don't have a lot of communication or writing skills 😅.
+                </p>
+                <p>
+                    But I am an engineer (You can say IronMan/BatMan/SpiderMan too😂😂).
+                </p>
+                <p>
+                    So, I know how to use my Computer.
+                </p>
+                <p>
+                    Hence this website. I made it for you.
+                </p>
+                <p>
+                    Therefore I want to ask you...
+                </p>
+                <p>
+                    (Scroll down...)
+                </p>
+                <br><br><br>
+                <div class="question-box">
+                    <h2>Will you be my Valentine? 🌹</h2>
+                    <div class="buttons">
+                        <button id="yesBtn">YES! 💓</button>
+                        <button id="noBtn">No 😭</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Teddy Decoration (Fixed in container) -->
+            <img src="https://media.tenor.com/u1z7v2v_7uAAAAAi/cute-teddy-bear.gif" alt="Teddy"
+                class="teddy-decoration">
+        </div>
+    </div>
+
+    <!-- Celebration Section (Hidden initially) -->
+    <div class="container hidden" id="celebrationSection">
+        <div class="letter-content" id="celebrationLetter">
+            <div class="letter-text">
+                <h1>I am honoured... Madamji 🙇🏻 🌸</h1>
+                <p>
+                    I knew you would say yes!
+                    But I also know it made you angry.
+                </p>
+                <p>
+                    The buttons didin't allow you to say no.😂
+                </p>
+                <p>
+                    Sorry for that.
+                </p>
+                <p>
+                    But thank you for always staying beside me and listening to me.
+                </p>
+                <p>
+                    Even though I can be irritating sometimes.
+                    Although I don't know what future holds for us.
+                    But I will cherish every memory we spent.
+                </p>
+                <p>
+                    Such one I have in form of a video.
+                    Might not be the best quality video or the best way to shoot it.
+                    May be the wierdest video we have ever shot.
+                </p>
+                <p>
+                    So...
+                </p>
+                <p>
+                    (Scroll down to see...)
+                </p>
+                <br><br><br>
+                <div class="video-box">
+                    <h2>Wierdest Video We Have Ever Shot 😂🎥</h2>
+                    <div class="buttons">
+                        <button id="videoBtn">Watch 😂🎥</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Romantic Candles -->
+        <div class="candle-container left-candle">
+            <div class="candle">
+                <div class="flame"></div>
+                <div class="wick"></div>
+                <div class="wax"></div>
+            </div>
+        </div>
+        <div class="candle-container right-candle">
+            <div class="candle">
+                <div class="flame"></div>
+                <div class="wick"></div>
+                <div class="wax"></div>
+            </div>
+        </div>
+
+        <!-- Video Background (Hidden initially, shown after click) -->
+        <div id="videoContainer" class="hidden">
+            <video id="memoriesVideo" controls playsinline webkit-playsinline>
+                <!-- Local video file -->
+                <source src="WhatsApp Video 2026-02-10 at 12.14.27 AM.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <button id="closeVideo">Close x</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
